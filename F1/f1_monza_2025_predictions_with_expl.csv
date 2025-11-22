@@ -1,0 +1,21 @@
+driver,constructor,grid,proba_top10,explanation
+Charles Leclerc,Ferrari,3,0.9743607394380637,Charles Leclerc finished in points (Top 10)
+Carlos Sainz,Ferrari,4,0.9673826847417699,dnfs_count_last5: 0
+Lando Norris,McLaren,5,0.957762167212795,dnfs_count_last5: 0
+Lewis Hamilton,Mercedes,7,0.941063821972764,dnfs_count_last5: 0
+George Russell,Mercedes,8,0.9390440151583812,dnfs_count_last5: 0
+Max Verstappen,Red Bull Racing,1,0.9352189247317185,"dnfs_count_last5: 1, dnfs_count_last5: 0, dnfs_count_last5: 1, dnfs_count_last5: 1, dnfs_count_last5: 0, dnfs_count_last5: 1, dnfs_count_last5: 0, dnfs_count_last5: 1, dnfs_count_last5: 0, dnfs_count_last5: 0,"
+Oscar Piastri,McLaren,6,0.920075870139419,dnfs_count_last5: 0
+Sergio Perez,Red Bull Racing,2,0.9008737268842365,"dnfs_count_last5: 1, proba_top10: 0.9008737268842365"
+Fernando Alonso,Aston Martin,9,0.6873557611264612,dnfs_count_last5: 0
+Lance Stroll,Aston Martin,10,0.3324877853043228,dnfs_count_last5: 0.3324877853043228
+Esteban Ocon,Alpine,12,0.30669116908825844,Esteban Ocon finished in points (Top 10)
+Pierre Gasly,Alpine,11,0.22433788019367837,dnfs_count_last5: 0.22433788019367837
+Yuki Tsunoda,RB,13,0.18047485386602866,Yuki Tsunoda finished in points (Top 10)
+Alexander Albon,Williams,15,0.057312567835796906,dnfs_count_last5: 0.0
+Valtteri Bottas,Sauber,17,0.012328449807482648,Valtteri Bottas finished in points (Top10)
+Daniel Ricciardo,RB,14,0.011743679084164795,Daniel Ricciardo finished in points (Top 10)
+Logan Sargeant,Williams,16,0.00911482516833413,"dnfs_count_last5: 0.0, dnfs_count_last5: 17.2, dnfs_count_last5: 0, dnfs_count_last5: 0.00911482516833413"
+Nico Hülkenberg,Haas,20,0.006753757770895441,Nico Hülkenberg finished in points (Top 10)
+Guanyu Zhou,Sauber,18,0.005059935468856127,dnfs_count_last5: 0.005059935468856127
+Kevin Magnussen,Haas,19,0.0006006477325898202,Kevin Magnussen finished in points (Top 10)

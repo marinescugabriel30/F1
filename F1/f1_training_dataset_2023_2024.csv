@@ -1,0 +1,321 @@
+season,round,date,race_name,circuit,driver_id,driver,constructor,grid,finish_position,status,laps,points,driver_points_season,team_points_season,last5_points,last5_avg_finish,last5_avg_grid,dnfs_pct,circuit_past_best,circuit_past_avg
+2023,1,2023-03-05,Bahrain GP,Sakhir,per,Sergio Perez,Red Bull Racing,2,2,Finished,75,18,18,18,0.0,2.0,2.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,ham,Lewis Hamilton,Mercedes,5,3,Finished,61,15,15,15,0.0,4.5,4.5,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,lec,Charles Leclerc,Ferrari,3,5,Finished,59,10,10,10,0.0,5.5,5.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,nor,Lando Norris,McLaren,7,6,Finished,79,8,8,8,0.0,4.0,3.5,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,rus,George Russell,Mercedes,4,7,Finished,53,6,6,6,0.0,7.5,7.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,pia,Oscar Piastri,McLaren,8,8,Finished,63,4,4,4,0.0,7.0,7.5,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,alo,Fernando Alonso,Aston Martin,9,9,Finished,65,2,2,2,0.0,9.0,9.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,str,Lance Stroll,Aston Martin,11,10,Finished,64,1,1,1,0.0,10.5,11.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,gas,Pierre Gasly,Alpine,12,11,Finished,57,0,0,0,0.0,11.0,12.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,oco,Esteban Ocon,Alpine,10,12,Finished,63,0,0,0,0.0,11.0,11.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,tsu,Yuki Tsunoda,RB,13,13,Finished,72,0,0,0,0.0,15.0,14.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,ric,Daniel Ricciardo,RB,17,14,Finished,77,0,0,0,0.0,14.0,13.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,zho,Guanyu Zhou,Sauber,18,15,Finished,74,0,0,0,0.0,18.0,18.5,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,alb,Alexander Albon,Williams,14,16,Finished,79,0,0,0,0.0,16.0,16.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,bot,Valtteri Bottas,Sauber,15,17,Finished,57,0,0,0,0.0,16.0,15.5,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,sar,Logan Sargeant,Williams,19,18,Finished,70,0,0,0,0.0,19.0,19.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,mag,Kevin Magnussen,Haas,20,19,Finished,65,0,0,0,0.0,18.5,18.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,hul,Nico Hülkenberg,Haas,16,20,Finished,62,0,0,0,0.0,18.0,16.5,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,sai,Carlos Sainz,Ferrari,6,21,DNF,51,0,0,0,0.0,6.5,6.0,0.0,,
+2023,1,2023-03-05,Bahrain GP,Sakhir,ver,Max Verstappen,Red Bull Racing,1,21,DNF,67,0,0,0,0.0,1.0,1.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,ver,Max Verstappen,Red Bull Racing,1,1,Finished,77,25,25,25,0.0,1.0,1.0,1.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,per,Sergio Perez,Red Bull Racing,3,2,Finished,51,18,36,36,18.0,2.0,2.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,ham,Lewis Hamilton,Mercedes,2,3,Finished,59,15,30,30,15.0,3.0,5.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,rus,George Russell,Mercedes,8,4,Finished,62,12,18,18,6.0,7.0,4.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,nor,Lando Norris,McLaren,4,5,Finished,79,10,18,18,8.0,6.0,7.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,lec,Charles Leclerc,Ferrari,5,6,Finished,74,8,18,18,10.0,5.0,3.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,pia,Oscar Piastri,McLaren,7,7,Finished,70,6,10,10,4.0,8.0,8.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,sai,Carlos Sainz,Ferrari,6,8,Finished,55,4,4,4,0.0,6.5,6.0,1.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,str,Lance Stroll,Aston Martin,11,10,Finished,77,1,2,2,1.0,10.0,11.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,gas,Pierre Gasly,Alpine,14,11,Finished,61,0,0,0,0.0,11.0,12.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,oco,Esteban Ocon,Alpine,10,12,Finished,61,0,0,0,0.0,12.0,10.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,ric,Daniel Ricciardo,RB,12,13,Finished,69,0,0,0,0.0,14.0,17.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,bot,Valtteri Bottas,Sauber,15,14,Finished,79,0,0,0,0.0,17.0,15.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,alb,Alexander Albon,Williams,16,15,Finished,79,0,0,0,0.0,16.0,14.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,tsu,Yuki Tsunoda,RB,13,16,Finished,60,0,0,0,0.0,13.0,13.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,mag,Kevin Magnussen,Haas,17,17,Finished,75,0,0,0,0.0,19.0,20.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,hul,Nico Hülkenberg,Haas,18,18,Finished,72,0,0,0,0.0,20.0,16.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,sar,Logan Sargeant,Williams,20,19,Finished,77,0,0,0,0.0,18.0,19.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,zho,Guanyu Zhou,Sauber,19,20,Finished,74,0,0,0,0.0,15.0,18.0,0.0,,
+2023,2,2023-03-26,Spanish GP,Barcelona-Catalunya,alo,Fernando Alonso,Aston Martin,9,21,DNF,77,0,2,2,2.0,9.0,9.0,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,ver,Max Verstappen,Red Bull Racing,1,1,Finished,69,25,50,50,25.0,1.0,1.0,0.5,,
+2023,3,2023-04-16,Monaco GP,Monaco,per,Sergio Perez,Red Bull Racing,2,2,Finished,58,18,54,54,36.0,2.0,2.5,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,nor,Lando Norris,McLaren,4,3,Finished,50,15,33,33,18.0,5.5,5.5,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,lec,Charles Leclerc,Ferrari,5,4,Finished,57,12,30,30,18.0,5.5,4.0,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,ham,Lewis Hamilton,Mercedes,3,5,Finished,56,10,40,40,30.0,3.0,3.5,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,pia,Oscar Piastri,McLaren,8,6,Finished,67,8,18,18,10.0,7.5,7.5,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,sai,Carlos Sainz,Ferrari,7,8,Finished,50,4,8,8,4.0,8.0,6.0,0.5,,
+2023,3,2023-04-16,Monaco GP,Monaco,alo,Fernando Alonso,Aston Martin,9,9,Finished,60,2,4,4,2.0,9.0,9.0,0.5,,
+2023,3,2023-04-16,Monaco GP,Monaco,gas,Pierre Gasly,Alpine,10,10,Finished,77,1,1,1,0.0,11.0,13.0,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,alb,Alexander Albon,Williams,14,11,Finished,74,0,0,0,0.0,15.5,15.0,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,str,Lance Stroll,Aston Martin,13,12,Finished,74,0,2,2,2.0,10.0,11.0,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,oco,Esteban Ocon,Alpine,15,13,Finished,67,0,0,0,0.0,12.0,10.0,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,ric,Daniel Ricciardo,RB,11,14,Finished,72,0,0,0,0.0,13.5,14.5,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,tsu,Yuki Tsunoda,RB,12,15,Finished,79,0,0,0,0.0,14.5,13.0,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,bot,Valtteri Bottas,Sauber,16,16,Finished,59,0,0,0,0.0,15.5,15.0,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,hul,Nico Hülkenberg,Haas,17,17,Finished,52,0,0,0,0.0,19.0,17.0,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,zho,Guanyu Zhou,Sauber,18,18,Finished,56,0,0,0,0.0,17.5,18.5,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,sar,Logan Sargeant,Williams,19,19,Finished,77,0,0,0,0.0,18.5,19.5,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,mag,Kevin Magnussen,Haas,20,20,Finished,65,0,0,0,0.0,18.0,18.5,0.0,,
+2023,3,2023-04-16,Monaco GP,Monaco,rus,George Russell,Mercedes,6,21,DNF,57,0,18,18,18.0,5.5,6.0,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,ver,Max Verstappen,Red Bull Racing,1,1,Finished,77,25,75,75,50.0,1.0,1.0,0.3333333333333333,,
+2023,4,2023-05-07,British GP,Silverstone,per,Sergio Perez,Red Bull Racing,2,2,Finished,78,18,72,72,54.0,2.0,2.3333333333333335,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,nor,Lando Norris,McLaren,3,3,Finished,65,15,48,48,33.0,4.666666666666667,5.0,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,sai,Carlos Sainz,Ferrari,8,4,Finished,68,12,20,20,8.0,8.0,6.333333333333333,0.3333333333333333,,
+2023,4,2023-05-07,British GP,Silverstone,pia,Oscar Piastri,McLaren,5,5,Finished,53,10,28,28,18.0,7.0,7.666666666666667,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,lec,Charles Leclerc,Ferrari,4,6,Finished,52,8,38,38,30.0,5.0,4.333333333333333,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,ham,Lewis Hamilton,Mercedes,7,7,Finished,66,6,46,46,40.0,3.6666666666666665,3.3333333333333335,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,rus,George Russell,Mercedes,6,8,Finished,66,4,22,22,18.0,5.5,6.0,0.3333333333333333,,
+2023,4,2023-05-07,British GP,Silverstone,alo,Fernando Alonso,Aston Martin,9,9,Finished,61,2,6,6,4.0,9.0,9.0,0.3333333333333333,,
+2023,4,2023-05-07,British GP,Silverstone,oco,Esteban Ocon,Alpine,11,10,Finished,77,1,1,1,0.0,12.333333333333334,11.666666666666666,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,gas,Pierre Gasly,Alpine,12,11,Finished,79,0,1,1,1.0,10.666666666666666,12.0,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,str,Lance Stroll,Aston Martin,13,12,Finished,78,0,2,2,2.0,10.666666666666666,11.666666666666666,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,bot,Valtteri Bottas,Sauber,15,13,Finished,63,0,0,0,0.0,15.666666666666666,15.333333333333334,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,ric,Daniel Ricciardo,RB,14,14,Finished,70,0,0,0,0.0,13.666666666666666,13.333333333333334,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,tsu,Yuki Tsunoda,RB,18,15,Finished,55,0,0,0,0.0,14.666666666666666,12.666666666666666,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,alb,Alexander Albon,Williams,16,16,Finished,52,0,0,0,0.0,14.0,14.666666666666666,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,hul,Nico Hülkenberg,Haas,10,17,Finished,77,0,0,0,0.0,18.333333333333332,17.0,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,zho,Guanyu Zhou,Sauber,17,18,Finished,58,0,0,0,0.0,17.666666666666668,18.333333333333332,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,sar,Logan Sargeant,Williams,19,19,Finished,54,0,0,0,0.0,18.666666666666668,19.333333333333332,0.0,,
+2023,4,2023-05-07,British GP,Silverstone,mag,Kevin Magnussen,Haas,20,20,Finished,73,0,0,0,0.0,18.666666666666668,19.0,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,ver,Max Verstappen,Red Bull Racing,1,1,Finished,56,25,100,100,75.0,1.0,1.0,0.25,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,per,Sergio Perez,Red Bull Racing,3,2,Finished,53,18,90,90,72.0,2.0,2.25,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,lec,Charles Leclerc,Ferrari,2,3,Finished,55,15,53,53,38.0,5.25,4.25,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,nor,Lando Norris,McLaren,6,4,Finished,62,12,60,60,48.0,4.25,4.5,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,sai,Carlos Sainz,Ferrari,7,5,Finished,69,10,30,30,20.0,6.666666666666667,6.75,0.25,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,ham,Lewis Hamilton,Mercedes,4,6,Finished,79,8,54,54,46.0,4.5,4.25,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,pia,Oscar Piastri,McLaren,5,7,Finished,64,6,34,34,28.0,6.5,7.0,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,rus,George Russell,Mercedes,8,8,Finished,52,4,26,26,22.0,6.333333333333333,6.0,0.25,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,gas,Pierre Gasly,Alpine,9,9,Finished,72,2,3,3,1.0,10.75,12.0,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,alo,Fernando Alonso,Aston Martin,10,10,Finished,57,1,7,7,6.0,9.0,9.0,0.25,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,oco,Esteban Ocon,Alpine,13,11,Finished,69,0,1,1,1.0,11.75,11.5,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,str,Lance Stroll,Aston Martin,12,12,Finished,65,0,2,2,2.0,11.0,12.0,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,tsu,Yuki Tsunoda,RB,14,13,Finished,62,0,0,0,0.0,14.75,14.0,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,hul,Nico Hülkenberg,Haas,11,14,Finished,67,0,0,0,0.0,18.0,15.25,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,ric,Daniel Ricciardo,RB,15,15,Finished,77,0,0,0,0.0,13.75,13.5,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,mag,Kevin Magnussen,Haas,17,16,Finished,59,0,0,0,0.0,19.0,19.25,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,alb,Alexander Albon,Williams,16,17,Finished,79,0,0,0,0.0,14.5,15.0,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,bot,Valtteri Bottas,Sauber,20,18,Finished,68,0,0,0,0.0,15.0,15.25,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,sar,Logan Sargeant,Williams,18,19,Finished,66,0,0,0,0.0,18.75,19.25,0.0,,
+2023,5,2023-05-28,Hungarian GP,Hungaroring,zho,Guanyu Zhou,Sauber,19,20,Finished,73,0,0,0,0.0,17.75,18.0,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,ver,Max Verstappen,Red Bull Racing,1,1,Finished,60,25,125,125,100.0,1.0,1.0,0.2,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,per,Sergio Perez,Red Bull Racing,3,3,Finished,61,15,105,105,90.0,2.0,2.4,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,ham,Lewis Hamilton,Mercedes,5,4,Finished,52,12,66,66,54.0,4.8,4.2,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,lec,Charles Leclerc,Ferrari,7,6,Finished,50,8,61,61,53.0,4.8,3.8,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,pia,Oscar Piastri,McLaren,4,7,Finished,57,6,40,40,34.0,6.6,6.6,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,rus,George Russell,Mercedes,8,8,Finished,59,4,30,30,26.0,6.75,6.4,0.2,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,alo,Fernando Alonso,Aston Martin,9,9,Finished,60,2,9,9,7.0,9.25,9.2,0.2,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,oco,Esteban Ocon,Alpine,11,10,Finished,61,1,2,2,1.0,11.6,11.8,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,str,Lance Stroll,Aston Martin,10,11,Finished,78,0,2,2,2.0,11.2,12.0,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,gas,Pierre Gasly,Alpine,12,12,Finished,62,0,3,3,3.0,10.4,11.4,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,ric,Daniel Ricciardo,RB,13,13,Finished,61,0,0,0,0.0,14.0,13.8,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,zho,Guanyu Zhou,Sauber,14,14,Finished,63,0,0,0,0.0,18.2,18.2,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,tsu,Yuki Tsunoda,RB,17,15,Finished,51,0,0,0,0.0,14.4,14.0,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,alb,Alexander Albon,Williams,16,16,Finished,78,0,0,0,0.0,15.0,15.2,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,bot,Valtteri Bottas,Sauber,20,17,Finished,68,0,0,0,0.0,15.6,16.2,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,mag,Kevin Magnussen,Haas,18,18,Finished,67,0,0,0,0.0,18.4,18.8,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,hul,Nico Hülkenberg,Haas,15,19,Finished,52,0,0,0,0.0,17.2,14.4,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,sar,Logan Sargeant,Williams,19,20,Finished,72,0,0,0,0.0,18.8,19.0,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,nor,Lando Norris,McLaren,2,21,DNF,50,0,60,60,60.0,4.2,4.8,0.0,,
+2023,6,2023-06-18,Belgian GP,Spa-Francorchamps,sai,Carlos Sainz,Ferrari,6,21,DNF,54,0,30,30,30.0,6.25,6.8,0.2,,
+2023,7,2023-07-09,Italian GP,Monza,ver,Max Verstappen,Red Bull Racing,1,1,Finished,70,25,150,150,125.0,1.0,1.0,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,per,Sergio Perez,Red Bull Racing,2,2,Finished,59,18,123,123,87.0,2.2,2.6,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,ham,Lewis Hamilton,Mercedes,5,3,Finished,75,15,81,81,51.0,5.0,4.2,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,nor,Lando Norris,McLaren,3,4,Finished,56,12,72,72,52.0,3.75,3.8,0.2,,
+2023,7,2023-07-09,Italian GP,Monza,sai,Carlos Sainz,Ferrari,4,5,Finished,63,10,40,40,30.0,6.25,6.8,0.2,,
+2023,7,2023-07-09,Italian GP,Monza,lec,Charles Leclerc,Ferrari,6,6,Finished,75,8,69,69,51.0,5.0,4.6,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,rus,George Russell,Mercedes,7,7,Finished,54,6,36,36,24.0,7.0,7.2,0.2,,
+2023,7,2023-07-09,Italian GP,Monza,pia,Oscar Piastri,McLaren,8,8,Finished,52,4,44,44,36.0,6.4,5.8,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,alo,Fernando Alonso,Aston Martin,9,9,Finished,72,2,11,11,7.0,9.25,9.2,0.2,,
+2023,7,2023-07-09,Italian GP,Monza,str,Lance Stroll,Aston Martin,11,10,Finished,78,1,3,3,1.0,11.4,11.8,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,oco,Esteban Ocon,Alpine,12,11,Finished,60,0,2,2,2.0,11.2,12.0,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,tsu,Yuki Tsunoda,RB,15,12,Finished,60,0,0,0,0.0,14.8,14.8,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,gas,Pierre Gasly,Alpine,14,13,Finished,67,0,3,3,3.0,10.6,11.4,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,ric,Daniel Ricciardo,RB,10,14,Finished,64,0,0,0,0.0,13.8,13.0,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,bot,Valtteri Bottas,Sauber,13,15,Finished,61,0,0,0,0.0,15.6,17.2,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,alb,Alexander Albon,Williams,18,16,Finished,58,0,0,0,0.0,15.0,15.6,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,mag,Kevin Magnussen,Haas,16,17,Finished,59,0,0,0,0.0,18.2,18.4,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,hul,Nico Hülkenberg,Haas,17,18,Finished,75,0,0,0,0.0,17.0,14.2,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,sar,Logan Sargeant,Williams,20,19,Finished,61,0,0,0,0.0,19.2,19.0,0.0,,
+2023,7,2023-07-09,Italian GP,Monza,zho,Guanyu Zhou,Sauber,19,20,Finished,66,0,0,0,0.0,18.0,17.4,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,ver,Max Verstappen,Red Bull Racing,1,1,Finished,58,25,175,175,125.0,1.0,1.0,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,per,Sergio Perez,Red Bull Racing,2,2,Finished,53,18,141,141,87.0,2.2,2.4,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,nor,Lando Norris,McLaren,3,3,Finished,76,15,87,87,54.0,3.5,3.6,0.2,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,lec,Charles Leclerc,Ferrari,6,4,Finished,71,12,81,81,51.0,5.0,4.8,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,sai,Carlos Sainz,Ferrari,5,5,Finished,66,10,50,50,36.0,5.5,6.4,0.2,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,rus,George Russell,Mercedes,7,6,Finished,58,8,44,44,18.0,7.75,7.0,0.2,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,ham,Lewis Hamilton,Mercedes,4,7,Finished,50,6,87,87,51.0,5.0,4.8,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,pia,Oscar Piastri,McLaren,8,8,Finished,70,4,48,48,34.0,6.6,6.0,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,str,Lance Stroll,Aston Martin,9,9,Finished,69,2,5,5,1.0,11.4,11.8,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,alo,Fernando Alonso,Aston Martin,12,10,Finished,62,1,12,12,9.0,9.2,9.2,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,oco,Esteban Ocon,Alpine,10,11,Finished,77,0,2,2,2.0,11.0,12.4,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,gas,Pierre Gasly,Alpine,11,12,Finished,65,0,3,3,3.0,11.0,11.4,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,alb,Alexander Albon,Williams,17,13,Finished,78,0,0,0,0.0,15.2,16.0,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,ric,Daniel Ricciardo,RB,13,14,Finished,62,0,0,0,0.0,14.0,12.6,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,tsu,Yuki Tsunoda,RB,14,15,Finished,63,0,0,0,0.0,14.0,15.2,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,bot,Valtteri Bottas,Sauber,16,16,Finished,52,0,0,0,0.0,15.8,16.8,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,sar,Logan Sargeant,Williams,15,17,Finished,78,0,0,0,0.0,19.2,19.0,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,zho,Guanyu Zhou,Sauber,19,18,Finished,55,0,0,0,0.0,18.0,17.4,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,hul,Nico Hülkenberg,Haas,20,19,Finished,67,0,0,0,0.0,17.0,14.0,0.0,,
+2023,8,2023-07-30,Brazilian GP,Interlagos,mag,Kevin Magnussen,Haas,18,20,Finished,68,0,0,0,0.0,18.2,18.2,0.0,,
+2024,1,2024-03-02,Bahrain GP,Sakhir,ver,Max Verstappen,Red Bull Racing,1,1,Finished,56,25,25,25,0.0,1.0,1.0,0.0,,
+2024,1,2024-03-02,Bahrain GP,Sakhir,per,Sergio Perez,Red Bull Racing,2,2,Finished,55,18,18,18,0.0,2.0,2.0,0.0,2.0,2.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,nor,Lando Norris,McLaren,3,4,Finished,51,12,12,12,0.0,4.5,3.5,0.0,6.0,6.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,ham,Lewis Hamilton,Mercedes,7,5,Finished,55,10,10,10,0.0,5.5,6.0,0.0,3.0,3.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,sai,Carlos Sainz,Ferrari,5,6,Finished,67,8,8,8,0.0,4.5,5.0,0.0,,
+2024,1,2024-03-02,Bahrain GP,Sakhir,pia,Oscar Piastri,McLaren,4,7,Finished,51,6,6,6,0.0,8.0,7.0,0.0,8.0,8.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,rus,George Russell,Mercedes,8,8,Finished,67,4,4,4,0.0,7.0,6.0,0.0,7.0,7.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,alo,Fernando Alonso,Aston Martin,9,9,Finished,79,2,2,2,0.0,9.0,9.0,0.0,9.0,9.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,oco,Esteban Ocon,Alpine,11,10,Finished,64,1,1,1,0.0,11.0,10.0,0.0,12.0,12.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,gas,Pierre Gasly,Alpine,12,11,Finished,76,0,0,0,0.0,12.0,13.5,0.0,11.0,11.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,str,Lance Stroll,Aston Martin,10,12,Finished,68,0,0,0,0.0,11.5,13.5,0.0,10.0,10.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,alb,Alexander Albon,Williams,15,13,Finished,51,0,0,0,0.0,13.5,15.0,0.0,16.0,16.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,ric,Daniel Ricciardo,RB,14,14,Finished,69,0,0,0,0.0,14.0,14.0,0.0,14.0,14.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,mag,Kevin Magnussen,Haas,13,15,Finished,74,0,0,0,0.0,18.0,19.0,0.0,19.0,19.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,bot,Valtteri Bottas,Sauber,18,16,Finished,55,0,0,0,0.0,17.0,16.0,0.0,17.0,17.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,hul,Nico Hülkenberg,Haas,16,17,Finished,50,0,0,0,0.0,17.0,15.5,0.0,20.0,20.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,tsu,Yuki Tsunoda,RB,17,19,Finished,64,0,0,0,0.0,14.0,13.5,0.0,13.0,13.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,sar,Logan Sargeant,Williams,20,20,Finished,77,0,0,0,0.0,19.0,18.5,0.0,18.0,18.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,lec,Charles Leclerc,Ferrari,6,21,DNF,77,0,0,0,0.0,3.0,5.0,0.0,5.0,5.0
+2024,1,2024-03-02,Bahrain GP,Sakhir,zho,Guanyu Zhou,Sauber,19,21,DNF,73,0,0,0,0.0,19.0,18.0,0.0,15.0,15.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,ver,Max Verstappen,Red Bull Racing,1,1,Finished,75,25,50,50,25.0,1.0,1.0,0.0,1.0,1.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,nor,Lando Norris,McLaren,3,2,Finished,53,18,30,30,12.0,4.0,3.0,0.0,5.0,5.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,lec,Charles Leclerc,Ferrari,4,3,Finished,50,15,15,15,0.0,3.0,6.0,1.0,6.0,6.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,per,Sergio Perez,Red Bull Racing,2,4,Finished,57,12,30,30,18.0,2.0,2.0,0.0,2.0,2.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,sai,Carlos Sainz,Ferrari,5,5,Finished,66,10,18,18,8.0,6.0,5.0,0.0,8.0,8.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,ham,Lewis Hamilton,Mercedes,6,6,Finished,52,8,18,18,10.0,5.0,7.0,0.0,3.0,3.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,pia,Oscar Piastri,McLaren,7,7,Finished,78,6,12,12,6.0,7.0,4.0,0.0,7.0,7.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,rus,George Russell,Mercedes,8,8,Finished,69,4,8,8,4.0,8.0,8.0,0.0,4.0,4.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,alo,Fernando Alonso,Aston Martin,9,9,Finished,64,2,4,4,2.0,9.0,9.0,0.0,,
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,oco,Esteban Ocon,Alpine,10,10,Finished,64,1,2,2,1.0,10.0,11.0,0.0,12.0,12.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,ric,Daniel Ricciardo,RB,11,11,Finished,73,0,0,0,0.0,14.0,14.0,0.0,13.0,13.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,str,Lance Stroll,Aston Martin,13,12,Finished,71,0,0,0,0.0,12.0,10.0,0.0,10.0,10.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,gas,Pierre Gasly,Alpine,18,13,Finished,63,0,0,0,0.0,11.0,12.0,0.0,11.0,11.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,hul,Nico Hülkenberg,Haas,14,14,Finished,75,0,0,0,0.0,17.0,16.0,0.0,18.0,18.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,sar,Logan Sargeant,Williams,16,15,Finished,77,0,0,0,0.0,20.0,20.0,0.0,19.0,19.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,tsu,Yuki Tsunoda,RB,19,16,Finished,72,0,0,0,0.0,19.0,17.0,0.0,16.0,16.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,zho,Guanyu Zhou,Sauber,12,17,Finished,63,0,0,0,0.0,19.0,19.0,1.0,20.0,20.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,bot,Valtteri Bottas,Sauber,15,18,Finished,73,0,0,0,0.0,16.0,18.0,0.0,14.0,14.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,alb,Alexander Albon,Williams,17,19,Finished,51,0,0,0,0.0,13.0,15.0,0.0,15.0,15.0
+2024,2,2024-03-23,Spanish GP,Barcelona-Catalunya,mag,Kevin Magnussen,Haas,20,20,Finished,62,0,0,0,0.0,15.0,13.0,0.0,17.0,17.0
+2024,3,2024-04-13,Monaco GP,Monaco,ver,Max Verstappen,Red Bull Racing,1,1,Finished,61,25,75,75,50.0,1.0,1.0,0.0,1.0,1.0
+2024,3,2024-04-13,Monaco GP,Monaco,per,Sergio Perez,Red Bull Racing,2,2,Finished,54,18,48,48,30.0,3.0,2.0,0.0,2.0,2.0
+2024,3,2024-04-13,Monaco GP,Monaco,lec,Charles Leclerc,Ferrari,6,3,Finished,55,15,30,30,15.0,3.0,5.0,0.5,4.0,4.0
+2024,3,2024-04-13,Monaco GP,Monaco,sai,Carlos Sainz,Ferrari,5,4,Finished,75,12,30,30,18.0,5.5,5.0,0.0,8.0,8.0
+2024,3,2024-04-13,Monaco GP,Monaco,ham,Lewis Hamilton,Mercedes,3,5,Finished,71,10,28,28,18.0,5.5,6.5,0.0,5.0,5.0
+2024,3,2024-04-13,Monaco GP,Monaco,nor,Lando Norris,McLaren,4,6,Finished,53,8,38,38,30.0,3.0,3.0,0.0,3.0,3.0
+2024,3,2024-04-13,Monaco GP,Monaco,rus,George Russell,Mercedes,8,7,Finished,68,6,14,14,8.0,8.0,8.0,0.0,,
+2024,3,2024-04-13,Monaco GP,Monaco,pia,Oscar Piastri,McLaren,7,8,Finished,69,4,16,16,12.0,7.0,5.5,0.0,6.0,6.0
+2024,3,2024-04-13,Monaco GP,Monaco,alo,Fernando Alonso,Aston Martin,9,9,Finished,50,2,6,6,4.0,9.0,9.0,0.0,9.0,9.0
+2024,3,2024-04-13,Monaco GP,Monaco,oco,Esteban Ocon,Alpine,16,10,Finished,69,1,3,3,2.0,10.0,10.5,0.0,13.0,13.0
+2024,3,2024-04-13,Monaco GP,Monaco,bot,Valtteri Bottas,Sauber,12,11,Finished,66,0,0,0,0.0,17.0,16.5,0.0,16.0,16.0
+2024,3,2024-04-13,Monaco GP,Monaco,alb,Alexander Albon,Williams,11,12,Finished,61,0,0,0,0.0,16.0,16.0,0.0,11.0,11.0
+2024,3,2024-04-13,Monaco GP,Monaco,str,Lance Stroll,Aston Martin,14,13,Finished,64,0,0,0,0.0,12.0,11.5,0.0,12.0,12.0
+2024,3,2024-04-13,Monaco GP,Monaco,gas,Pierre Gasly,Alpine,15,14,Finished,50,0,0,0,0.0,12.0,15.0,0.0,10.0,10.0
+2024,3,2024-04-13,Monaco GP,Monaco,tsu,Yuki Tsunoda,RB,13,15,Finished,75,0,0,0,0.0,17.5,18.0,0.0,15.0,15.0
+2024,3,2024-04-13,Monaco GP,Monaco,hul,Nico Hülkenberg,Haas,10,16,Finished,63,0,0,0,0.0,15.5,15.0,0.0,17.0,17.0
+2024,3,2024-04-13,Monaco GP,Monaco,mag,Kevin Magnussen,Haas,20,17,Finished,55,0,0,0,0.0,17.5,16.5,0.0,20.0,20.0
+2024,3,2024-04-13,Monaco GP,Monaco,ric,Daniel Ricciardo,RB,17,18,Finished,54,0,0,0,0.0,12.5,12.5,0.0,14.0,14.0
+2024,3,2024-04-13,Monaco GP,Monaco,zho,Guanyu Zhou,Sauber,18,19,Finished,79,0,0,0,0.0,17.0,15.5,0.5,18.0,18.0
+2024,3,2024-04-13,Monaco GP,Monaco,sar,Logan Sargeant,Williams,19,20,Finished,60,0,0,0,0.0,17.5,18.0,0.0,19.0,19.0
+2024,4,2024-05-04,British GP,Silverstone,ver,Max Verstappen,Red Bull Racing,1,1,Finished,63,25,100,100,75.0,1.0,1.0,0.0,1.0,1.0
+2024,4,2024-05-04,British GP,Silverstone,per,Sergio Perez,Red Bull Racing,2,2,Finished,70,18,66,66,48.0,2.6666666666666665,2.0,0.0,2.0,2.0
+2024,4,2024-05-04,British GP,Silverstone,nor,Lando Norris,McLaren,3,3,Finished,57,15,53,53,38.0,4.0,3.3333333333333335,0.0,3.0,3.0
+2024,4,2024-05-04,British GP,Silverstone,sai,Carlos Sainz,Ferrari,4,4,Finished,57,12,42,42,30.0,5.0,5.0,0.0,4.0,4.0
+2024,4,2024-05-04,British GP,Silverstone,rus,George Russell,Mercedes,5,5,Finished,68,10,24,24,14.0,7.666666666666667,8.0,0.0,8.0,8.0
+2024,4,2024-05-04,British GP,Silverstone,lec,Charles Leclerc,Ferrari,7,6,Finished,56,8,38,38,30.0,3.0,5.333333333333333,0.3333333333333333,6.0,6.0
+2024,4,2024-05-04,British GP,Silverstone,ham,Lewis Hamilton,Mercedes,6,7,Finished,68,6,34,34,28.0,5.333333333333333,5.333333333333333,0.0,7.0,7.0
+2024,4,2024-05-04,British GP,Silverstone,pia,Oscar Piastri,McLaren,8,8,Finished,55,4,20,20,16.0,7.333333333333333,6.0,0.0,5.0,5.0
+2024,4,2024-05-04,British GP,Silverstone,alo,Fernando Alonso,Aston Martin,9,9,Finished,55,2,8,8,6.0,9.0,9.0,0.0,9.0,9.0
+2024,4,2024-05-04,British GP,Silverstone,str,Lance Stroll,Aston Martin,16,10,Finished,52,1,1,1,0.0,12.333333333333334,12.333333333333334,0.0,12.0,12.0
+2024,4,2024-05-04,British GP,Silverstone,gas,Pierre Gasly,Alpine,13,11,Finished,56,0,0,0,0.0,12.666666666666666,15.0,0.0,11.0,11.0
+2024,4,2024-05-04,British GP,Silverstone,tsu,Yuki Tsunoda,RB,11,12,Finished,68,0,0,0,0.0,16.666666666666668,16.333333333333332,0.0,15.0,15.0
+2024,4,2024-05-04,British GP,Silverstone,oco,Esteban Ocon,Alpine,10,13,Finished,57,0,3,3,3.0,10.0,12.333333333333334,0.0,10.0,10.0
+2024,4,2024-05-04,British GP,Silverstone,ric,Daniel Ricciardo,RB,14,14,Finished,59,0,0,0,0.0,14.333333333333334,14.0,0.0,14.0,14.0
+2024,4,2024-05-04,British GP,Silverstone,sar,Logan Sargeant,Williams,12,15,Finished,69,0,0,0,0.0,18.333333333333332,18.333333333333332,0.0,19.0,19.0
+2024,4,2024-05-04,British GP,Silverstone,alb,Alexander Albon,Williams,17,16,Finished,64,0,0,0,0.0,14.666666666666666,14.333333333333334,0.0,16.0,16.0
+2024,4,2024-05-04,British GP,Silverstone,hul,Nico Hülkenberg,Haas,18,17,Finished,64,0,0,0,0.0,15.666666666666666,13.333333333333334,0.0,17.0,17.0
+2024,4,2024-05-04,British GP,Silverstone,bot,Valtteri Bottas,Sauber,15,18,Finished,78,0,0,0,0.0,15.0,15.0,0.0,13.0,13.0
+2024,4,2024-05-04,British GP,Silverstone,zho,Guanyu Zhou,Sauber,20,20,Finished,69,0,0,0,0.0,18.0,16.333333333333332,0.3333333333333333,18.0,18.0
+2024,4,2024-05-04,British GP,Silverstone,mag,Kevin Magnussen,Haas,19,21,DNF,50,0,0,0,0.0,17.333333333333332,17.666666666666668,0.0,20.0,20.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,ver,Max Verstappen,Red Bull Racing,1,1,Finished,57,25,125,125,100.0,1.0,1.0,0.0,1.0,1.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,lec,Charles Leclerc,Ferrari,5,3,Finished,70,15,53,53,38.0,4.0,5.75,0.25,3.0,3.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,rus,George Russell,Mercedes,3,4,Finished,64,12,36,36,24.0,7.0,7.25,0.0,8.0,8.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,sai,Carlos Sainz,Ferrari,6,5,Finished,58,10,52,52,42.0,4.75,4.75,0.0,5.0,5.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,nor,Lando Norris,McLaren,7,6,Finished,70,8,61,61,53.0,3.75,3.25,0.0,4.0,4.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,ham,Lewis Hamilton,Mercedes,4,7,Finished,58,6,40,40,34.0,5.75,5.5,0.0,6.0,6.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,pia,Oscar Piastri,McLaren,8,8,Finished,59,4,24,24,20.0,7.5,6.5,0.0,7.0,7.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,alo,Fernando Alonso,Aston Martin,9,9,Finished,69,2,10,10,8.0,9.0,9.0,0.0,10.0,10.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,tsu,Yuki Tsunoda,RB,11,10,Finished,74,1,1,1,0.0,15.5,15.0,0.0,13.0,13.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,oco,Esteban Ocon,Alpine,10,11,Finished,70,0,3,3,3.0,10.75,11.75,0.0,11.0,11.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,alb,Alexander Albon,Williams,12,12,Finished,75,0,0,0,0.0,15.0,15.0,0.0,17.0,17.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,str,Lance Stroll,Aston Martin,14,13,Finished,58,0,1,1,1.0,11.75,13.25,0.0,12.0,12.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,hul,Nico Hülkenberg,Haas,15,14,Finished,52,0,0,0,0.0,16.0,14.5,0.0,14.0,14.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,gas,Pierre Gasly,Alpine,16,15,Finished,69,0,0,0,0.0,12.25,14.5,0.0,9.0,9.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,mag,Kevin Magnussen,Haas,17,17,Finished,75,0,0,0,0.0,17.333333333333332,18.0,0.25,16.0,16.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,sar,Logan Sargeant,Williams,18,18,Finished,60,0,0,0,0.0,17.5,16.75,0.0,19.0,19.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,zho,Guanyu Zhou,Sauber,19,19,Finished,55,0,0,0,0.0,18.666666666666668,17.25,0.25,20.0,20.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,bot,Valtteri Bottas,Sauber,20,20,Finished,51,0,0,0,0.0,15.75,15.0,0.0,18.0,18.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,per,Sergio Perez,Red Bull Racing,2,21,DNF,64,0,66,66,66.0,2.5,2.0,0.0,2.0,2.0
+2024,5,2024-05-25,Hungarian GP,Hungaroring,ric,Daniel Ricciardo,RB,13,21,DNF,74,0,0,0,0.0,14.25,14.0,0.0,15.0,15.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,ham,Lewis Hamilton,Mercedes,3,2,Finished,68,18,58,58,40.0,6.0,5.2,0.0,4.0,4.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,nor,Lando Norris,McLaren,2,3,Finished,63,15,76,76,61.0,4.2,4.0,0.0,,
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,sai,Carlos Sainz,Ferrari,4,4,Finished,51,12,64,64,52.0,4.8,5.0,0.0,,
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,lec,Charles Leclerc,Ferrari,5,5,Finished,77,10,63,63,53.0,3.75,5.6,0.2,6.0,6.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,per,Sergio Perez,Red Bull Racing,6,6,Finished,50,8,74,74,66.0,2.5,2.0,0.2,3.0,3.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,rus,George Russell,Mercedes,7,7,Finished,72,6,42,42,36.0,6.4,6.4,0.0,8.0,8.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,pia,Oscar Piastri,McLaren,8,8,Finished,72,4,28,28,24.0,7.6,6.8,0.0,7.0,7.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,alo,Fernando Alonso,Aston Martin,13,9,Finished,77,2,12,12,10.0,9.0,9.0,0.0,9.0,9.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,gas,Pierre Gasly,Alpine,12,10,Finished,67,1,1,1,0.0,12.8,14.8,0.0,12.0,12.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,str,Lance Stroll,Aston Martin,14,11,Finished,56,0,1,1,1.0,12.0,13.4,0.0,11.0,11.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,ric,Daniel Ricciardo,RB,9,12,Finished,78,0,0,0,0.0,14.25,13.8,0.2,13.0,13.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,alb,Alexander Albon,Williams,11,13,Finished,57,0,0,0,0.0,14.4,14.4,0.0,16.0,16.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,oco,Esteban Ocon,Alpine,10,14,Finished,50,0,3,3,3.0,10.8,11.4,0.0,10.0,10.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,tsu,Yuki Tsunoda,RB,15,15,Finished,74,0,1,1,1.0,14.4,14.2,0.0,15.0,15.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,zho,Guanyu Zhou,Sauber,18,16,Finished,72,0,0,0,0.0,18.75,17.6,0.2,14.0,14.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,sar,Logan Sargeant,Williams,16,17,Finished,52,0,0,0,0.0,17.6,17.0,0.0,20.0,20.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,bot,Valtteri Bottas,Sauber,17,18,Finished,73,0,0,0,0.0,16.6,16.0,0.0,17.0,17.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,hul,Nico Hülkenberg,Haas,19,19,Finished,72,0,0,0,0.0,15.6,14.6,0.0,19.0,19.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,mag,Kevin Magnussen,Haas,20,20,Finished,76,0,0,0,0.0,17.25,17.8,0.2,18.0,18.0
+2024,6,2024-06-15,Belgian GP,Spa-Francorchamps,ver,Max Verstappen,Red Bull Racing,1,21,DNF,59,0,125,125,125.0,1.0,1.0,0.0,1.0,1.0
+2024,7,2024-07-06,Italian GP,Monza,ver,Max Verstappen,Red Bull Racing,1,1,Finished,71,25,150,150,100.0,1.0,1.0,0.2,1.0,1.0
+2024,7,2024-07-06,Italian GP,Monza,per,Sergio Perez,Red Bull Racing,2,2,Finished,71,18,92,92,56.0,3.5,2.8,0.2,2.0,2.0
+2024,7,2024-07-06,Italian GP,Monza,lec,Charles Leclerc,Ferrari,5,3,Finished,60,15,78,78,63.0,4.0,5.4,0.0,6.0,6.0
+2024,7,2024-07-06,Italian GP,Monza,ham,Lewis Hamilton,Mercedes,6,4,Finished,63,12,70,70,48.0,5.4,4.4,0.0,3.0,3.0
+2024,7,2024-07-06,Italian GP,Monza,nor,Lando Norris,McLaren,7,5,Finished,53,10,86,86,64.0,4.0,3.8,0.0,4.0,4.0
+2024,7,2024-07-06,Italian GP,Monza,pia,Oscar Piastri,McLaren,3,6,Finished,75,8,36,36,22.0,7.8,7.6,0.0,8.0,8.0
+2024,7,2024-07-06,Italian GP,Monza,rus,George Russell,Mercedes,4,7,Finished,75,6,48,48,38.0,6.2,6.2,0.0,7.0,7.0
+2024,7,2024-07-06,Italian GP,Monza,sai,Carlos Sainz,Ferrari,8,8,Finished,78,4,68,68,56.0,4.4,4.8,0.0,5.0,5.0
+2024,7,2024-07-06,Italian GP,Monza,alo,Fernando Alonso,Aston Martin,9,9,Finished,62,2,14,14,10.0,9.0,9.8,0.0,9.0,9.0
+2024,7,2024-07-06,Italian GP,Monza,str,Lance Stroll,Aston Martin,10,10,Finished,51,1,2,2,1.0,11.8,14.2,0.0,10.0,10.0
+2024,7,2024-07-06,Italian GP,Monza,oco,Esteban Ocon,Alpine,17,11,Finished,72,0,3,3,2.0,11.6,11.2,0.0,11.0,11.0
+2024,7,2024-07-06,Italian GP,Monza,tsu,Yuki Tsunoda,RB,13,12,Finished,54,0,1,1,1.0,13.6,13.8,0.0,12.0,12.0
+2024,7,2024-07-06,Italian GP,Monza,gas,Pierre Gasly,Alpine,14,13,Finished,60,0,1,1,1.0,12.6,14.8,0.0,13.0,13.0
+2024,7,2024-07-06,Italian GP,Monza,alb,Alexander Albon,Williams,15,14,Finished,55,0,0,0,0.0,14.4,13.6,0.0,16.0,16.0
+2024,7,2024-07-06,Italian GP,Monza,bot,Valtteri Bottas,Sauber,11,15,Finished,67,0,0,0,0.0,17.0,15.8,0.0,15.0,15.0
+2024,7,2024-07-06,Italian GP,Monza,ric,Daniel Ricciardo,RB,16,16,Finished,70,0,0,0,0.0,13.75,12.8,0.2,14.0,14.0
+2024,7,2024-07-06,Italian GP,Monza,hul,Nico Hülkenberg,Haas,12,17,Finished,59,0,0,0,0.0,16.0,15.2,0.0,18.0,18.0
+2024,7,2024-07-06,Italian GP,Monza,zho,Guanyu Zhou,Sauber,18,18,Finished,53,0,0,0,0.0,18.2,17.4,0.0,20.0,20.0
+2024,7,2024-07-06,Italian GP,Monza,mag,Kevin Magnussen,Haas,19,19,Finished,58,0,0,0,0.0,18.5,19.2,0.2,17.0,17.0
+2024,7,2024-07-06,Italian GP,Monza,sar,Logan Sargeant,Williams,20,20,Finished,55,0,0,0,0.0,17.0,16.2,0.0,19.0,19.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,ver,Max Verstappen,Red Bull Racing,1,1,Finished,78,25,175,175,100.0,1.0,1.0,0.2,1.0,1.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,per,Sergio Perez,Red Bull Racing,2,2,Finished,66,18,110,110,62.0,3.0,2.8,0.2,2.0,2.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,lec,Charles Leclerc,Ferrari,3,3,Finished,59,15,93,93,63.0,4.0,5.6,0.0,4.0,4.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,sai,Carlos Sainz,Ferrari,4,4,Finished,74,12,80,80,50.0,5.0,5.4,0.0,5.0,5.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,rus,George Russell,Mercedes,5,5,Finished,72,10,58,58,40.0,6.0,5.4,0.0,6.0,6.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,nor,Lando Norris,McLaren,8,6,Finished,66,8,94,94,56.0,4.6,4.6,0.0,3.0,3.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,ham,Lewis Hamilton,Mercedes,7,7,Finished,64,6,76,76,52.0,5.0,4.4,0.0,7.0,7.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,pia,Oscar Piastri,McLaren,6,8,Finished,61,4,40,40,24.0,7.6,6.8,0.0,8.0,8.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,alo,Fernando Alonso,Aston Martin,9,9,Finished,79,2,16,16,10.0,9.0,9.8,0.0,10.0,10.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,str,Lance Stroll,Aston Martin,11,10,Finished,65,1,3,3,2.0,11.4,13.6,0.0,9.0,9.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,gas,Pierre Gasly,Alpine,12,11,Finished,73,0,1,1,1.0,12.6,14.0,0.0,12.0,12.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,oco,Esteban Ocon,Alpine,10,12,Finished,68,0,3,3,1.0,11.8,12.6,0.0,11.0,11.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,tsu,Yuki Tsunoda,RB,14,13,Finished,57,0,1,1,1.0,12.8,12.6,0.0,15.0,15.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,ric,Daniel Ricciardo,RB,17,14,Finished,70,0,0,0,0.0,15.0,13.8,0.2,14.0,14.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,bot,Valtteri Bottas,Sauber,18,15,Finished,66,0,0,0,0.0,16.4,15.0,0.0,16.0,16.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,mag,Kevin Magnussen,Haas,15,16,Finished,72,0,0,0,0.0,18.25,19.0,0.2,20.0,20.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,hul,Nico Hülkenberg,Haas,19,17,Finished,54,0,0,0,0.0,16.6,14.8,0.0,19.0,19.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,alb,Alexander Albon,Williams,16,18,Finished,71,0,0,0,0.0,13.4,13.2,0.0,13.0,13.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,zho,Guanyu Zhou,Sauber,13,19,Finished,65,0,0,0,0.0,18.4,18.6,0.0,18.0,18.0
+2024,8,2024-07-27,Brazilian GP,Interlagos,sar,Logan Sargeant,Williams,20,20,Finished,55,0,0,0,0.0,18.0,17.0,0.0,17.0,17.0

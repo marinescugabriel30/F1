@@ -1,0 +1,21 @@
+driver,grid,proba_top10,explanation
+VER,1,0.999999313535674,"dnfs_count last5: 0, delta_last2_avg_finish: -5.0"
+RUS,5,0.9997799153285587,dnfs_count_last5 is 0.9997799153285587
+NOR,7,0.9985882717620824,NOR finishes in points (Top10)
+PIA,9,0.9984845432478072,PIA is a 1.608 grid.
+ALB,19,0.9921264543316388,dnfs_count_last5 is 0.9921264543316388
+LEC,10,0.977213670616327,dnfs_count last5: 0
+LAW,3,0.9661537588872836,"dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_"
+TSU,6,0.9609186339262331,dnfs_count_last5: 0
+HAM,12,0.9575906434300064,HAM is likely to finish in points (Top10)
+BEA,15,0.9033900016224876,dnfs_count_last5 is 0.9033900016224876.
+SAI,2,0.8825155345279082,"dnfs_count_last5 is 4.0, dnfs_count_last5 is 4.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_last5 is 0.0, dnfs_count_"
+ANT,4,0.7223098888025038,ANT is likely to finish in points (Top10)
+HAD,8,0.5059520899418136,"dnfs_count_last5 is 0.0320000000000005, dnfs_count_last5 is 0.0320000000000005, dnfs_count_last5 is 0.0320000000000001, dnfs_count_last5 is 0.0320000000000001, dnfs_count_last5 is 0.0320000000000001, dnfs_count_last5 is 0.0320000000000001, dnfs_count_last5 is "
+BOR,13,0.2916982634726593,dnfs_count_last5: 0.2916982634726593
+GAS,18,0.12404870532172968,dnfs_count_last5: 0
+OCO,20,0.04274808636192266,OCO has a total of 0.064 points and a dnfs_count of 0 for a total of 0.064 points.
+STR,14,0.01349644758430274,STR is likely to finish in points (Top10)
+HUL,17,0.012465901320962227,dnfs_count_last5 is 0.01265901320962227
+COL,16,0.005438221252889294,"COL's dnfs_count last5 is 0.04, dnfs_count last5 is 0.04, dnfs_count last5 is 0.04, dnfs_count last5 is 0.04, dnfs_count last5 is 0.04, dnfs_count last5 is 0.04, dnfs_count last5 is 0.04, dnfs_count last5 is 0.04, dnfs_count last5 is 0.0"
+ALO,11,0.0028937250708582015,dnfs_count_last5: 0
